@@ -1,0 +1,101 @@
+/* Vite, React icons, Tailwindcss, hot toast, daisyui */
+
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* google font inter */
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+:root {
+  --font-inter: "Inter", sans-serif;
+}
+
+html {
+  /* background-color: white; */
+  color: black;
+}
+
+/* Banner style  */
+.banner-slider-item {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7.5rem;
+}
+.banner-image {
+  position: relative;
+  z-index: 2;
+}
+.banner-image::before {
+  content: "";
+  position: absolute;
+  bottom: -25px;
+  right: 0;
+  max-width: 747px;
+  width: 90%;
+  /* min-height: 747px; */
+  height: 100%;
+  background-color: #e1e3e5;
+  border-radius: 100%;
+  z-index: -1;
+}
+
+.slick-dots {
+  bottom: 30px !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+}
+
+.slick-dots li {
+  margin: 0 6px !important;
+}
+
+.slick-dots li button:before {
+  font-size: 16px !important;
+  line-height: 20px !important;
+  opacity: 0.2 !important;
+}
+
+.slick-dots li.slick-active button:before {
+  color: #474545 !important;
+  opacity: 1 !important;
+  font-size: 20px !important;
+}
+
+.slick-prev {
+  left: -60px !important;
+}
+
+.slick-next {
+  right: -60px !important;
+}
+
+.slick-prev:before,
+.slick-next:before {
+  font-size: 40px !important;
+  opacity: 0.9 !important;
+  color: white !important;
+}
+.slick-prev:before,
+.slick-next:before {
+  font-size: 40px !important;
+  opacity: 0.9 !important;
+  color: #029fae !important;
+}
+
+.delivery-Component {
+  margin-top: -40px;
+}
+
+.client_say_description {
+  position: relative;
+}
+.client_say_description::before {
+  position: absolute;
+  content: "";
+  top: 0;
+  left: -27px;
+  width: 3px;
+  height: 100%;
+  background-color: #007580;
+}
